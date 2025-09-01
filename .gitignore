@@ -4,7 +4,6 @@
 .DS_Store
 pubspec_overrides.yaml
 .idea
-.vscode
 *.iml
 .flutter-plugins-dependencies
 .flutter-plugins
@@ -28,3 +27,5 @@ powersync_sync.worker.js*
 *.dylib
 *.dll
 *.so
+config.bat
+node_modules
